@@ -1,0 +1,18 @@
+package testcases;
+
+import java.time.Duration;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+public class TestCase123 {
+@Test
+public void test() {
+	WebDriver driver = new ChromeDriver();
+	driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
+	driver.manage().window().maximize();
+	driver.get("https://github.com/");
+	driver.quit();
+}
+}
